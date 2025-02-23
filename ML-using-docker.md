@@ -2,3 +2,13 @@
 `git--version`
 Step 1: GIT Installation
 ![image](https://github.com/user-attachments/assets/bcb7b9cb-8cae-4e07-b7d3-8c862b7e08ad)
+
+Step:2:
+![image](https://github.com/user-attachments/assets/9f54b1d8-1855-4fc5-948f-3da32c96c021)
+step:3:
+![image](https://github.com/user-attachments/assets/9d920127-4a88-4fcb-9b0a-5349fede2c81)
+step:3:
+![image](https://github.com/user-attachments/assets/436d3564-9695-489f-974f-69afffc15c6f)
+step:4:
+![image](https://github.com/user-attachments/assets/7b5d9e6c-d191-41e4-9964-f7ac3fff1512)
+
