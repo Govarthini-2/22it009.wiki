@@ -14,3 +14,6 @@ step:4:
 step 5:
 ![image](https://github.com/user-attachments/assets/4ba340ea-30e0-40e2-af2e-8dc94488ad20)
 
+step 6:
+Docker installation
+![image](https://github.com/user-attachments/assets/91025ca9-165a-425f-a0b5-d33fae168b4d)
