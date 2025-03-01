@@ -22,8 +22,13 @@ step:10 docker ps -a
 ![image](https://github.com/user-attachments/assets/c144596f-97e7-417d-88cf-99a1bd758733)
 step: 11 docker rm
 ![image](https://github.com/user-attachments/assets/60a784f2-cbec-418d-b89e-d10feda787a9)
-step 12:
+step 12:docker pull docker/getting-started
 ![image](https://github.com/user-attachments/assets/a986ce42-5a3b-4141-9254-0d3cea810fc8)
+step 13:docker image ls
+![image](https://github.com/user-attachments/assets/c8d248d2-38d8-46ba-b8d0-6d81dcf2fbcf)
+step 14:docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/59c691b2-4cba-4047-9faa-31171f709d85)
+
 
 
 
