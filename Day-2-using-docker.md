@@ -36,6 +36,10 @@ step: 17 docker run -d docker/getting-started
 ![image](https://github.com/user-attachments/assets/3901e52e-ca7a-4c15-b039-f01d05a86bae)
 step 18:docker ps
 ![image](https://github.com/user-attachments/assets/a71125ff-6e8e-44b4-bb4d-56a8ac844c22)
+step 19:
+![image](https://github.com/user-attachments/assets/3fcf35af-16c0-483a-9c2a-a59a9a05c811)
+step: 20: roll number
+![image](https://github.com/user-attachments/assets/2501d671-0bf1-4e23-ba45-c964928fdcda)
 
 
 
