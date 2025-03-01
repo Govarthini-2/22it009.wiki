@@ -67,6 +67,28 @@ step 21: docker login
 step 22:docker logout
 ![image](https://github.com/user-attachments/assets/808d0b86-82fd-4691-95b1-7d0ba6f6e703)
 
+step 23:python -V
+![image](https://github.com/user-attachments/assets/fb5566f2-09f9-4b3f-9950-cdf87fa148f8)
+
+step 24: write the code and it save on vscode and it run on vs terminal python installaton
+![image](https://github.com/user-attachments/assets/5bfd1638-cc45-471e-ba9a-490ed73a3e99)
+
+step 25: pip install flask
+![image](https://github.com/user-attachments/assets/732c7271-a99a-4030-9311-75767ac33884)
+
+step 26:python hello-world.py (Execution)
+![image](https://github.com/user-attachments/assets/965bd50f-b094-410b-b86a-0a74d0ab041c)
+
+step 27:hello world!
+![image](https://github.com/user-attachments/assets/576949c3-6356-4cf5-9311-1681fa25b0d4)
+
+step 28:get details
+![image](https://github.com/user-attachments/assets/5ff7f222-2a03-475b-83d0-95158942e37c)
+
+
+
+
+
 
 
 
