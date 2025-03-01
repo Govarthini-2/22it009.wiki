@@ -20,6 +20,8 @@ step 9:docker ps
 ![image](https://github.com/user-attachments/assets/371b2d5c-cc76-498f-87dd-e90340dcaf78)
 step:10 docker ps -a
 ![image](https://github.com/user-attachments/assets/c144596f-97e7-417d-88cf-99a1bd758733)
+step: 11 docker rm
+![image](https://github.com/user-attachments/assets/60a784f2-cbec-418d-b89e-d10feda787a9)
 
 
 
