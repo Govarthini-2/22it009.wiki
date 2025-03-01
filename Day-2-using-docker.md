@@ -32,6 +32,11 @@ step 15:ctrl+c
 ![image](https://github.com/user-attachments/assets/149db8e6-4475-4eb1-b713-7ea20d608b86)
 step 16: docker ps
 ![image](https://github.com/user-attachments/assets/9a93b629-c914-46ac-aca1-72fe5cb7566d)
+step: 17 docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/3901e52e-ca7a-4c15-b039-f01d05a86bae)
+step 18:docker ps
+![image](https://github.com/user-attachments/assets/a71125ff-6e8e-44b4-bb4d-56a8ac844c22)
+
 
 
 
