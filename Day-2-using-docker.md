@@ -1,33 +1,48 @@
 docker Installation:
 ![image](https://github.com/user-attachments/assets/4075d50a-02ce-4425-98b8-d88b3fa8893c)
+
 step 2: set the docker version
 ![image](https://github.com/user-attachments/assets/95814792-f649-448c-bd3f-09a53be8d68e)
+
 step:3 docker images not visible
 ![image](https://github.com/user-attachments/assets/79834abf-f8c9-4ca2-92f3-126514c2c93b)
+
 step 4: docker hub sign up
 ![image](https://github.com/user-attachments/assets/465c14e6-c943-44aa-8e3e-524ab9617b66)
+
 step 5:docker pull hello-wordld
 ![image](https://github.com/user-attachments/assets/2054d1cf-d0ec-4de4-98dd-0e0fd776b8df)
+
 step 6: docker pull nginx
 ![image](https://github.com/user-attachments/assets/7c27cfac-54c2-470d-8c42-2a0447e0def0)
+
 step 7: remove images
 ![image](https://github.com/user-attachments/assets/4aae8196-f478-47a2-8f8d-a2e5632d2854)
+
 step *:docker run hello-world
 ![image](https://github.com/user-attachments/assets/c86419e8-e6ef-45f9-955d-09cc95c6085b)
+
 step 8:container ls
 ![image](https://github.com/user-attachments/assets/371b2d5c-cc76-498f-87dd-e90340dcaf78)
+
 step 9:docker ps
 ![image](https://github.com/user-attachments/assets/371b2d5c-cc76-498f-87dd-e90340dcaf78)
+
 step:10 docker ps -a
 ![image](https://github.com/user-attachments/assets/c144596f-97e7-417d-88cf-99a1bd758733)
+
 step: 11 docker rm
 ![image](https://github.com/user-attachments/assets/60a784f2-cbec-418d-b89e-d10feda787a9)
+
 step 12:docker pull docker/getting-started
 ![image](https://github.com/user-attachments/assets/a986ce42-5a3b-4141-9254-0d3cea810fc8)
+
 step 13:docker image ls
 ![image](https://github.com/user-attachments/assets/c8d248d2-38d8-46ba-b8d0-6d81dcf2fbcf)
+
 step 14:docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/59c691b2-4cba-4047-9faa-31171f709d85)
+
 step 15:ctrl+c
 ![image](https://github.com/user-attachments/assets/149db8e6-4475-4eb1-b713-7ea20d608b86)
 
