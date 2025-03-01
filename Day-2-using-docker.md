@@ -28,6 +28,11 @@ step 13:docker image ls
 ![image](https://github.com/user-attachments/assets/c8d248d2-38d8-46ba-b8d0-6d81dcf2fbcf)
 step 14:docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/59c691b2-4cba-4047-9faa-31171f709d85)
+step 15:ctrl+c
+![image](https://github.com/user-attachments/assets/149db8e6-4475-4eb1-b713-7ea20d608b86)
+step 16: docker ps
+![image](https://github.com/user-attachments/assets/9a93b629-c914-46ac-aca1-72fe5cb7566d)
+
 
 
 
