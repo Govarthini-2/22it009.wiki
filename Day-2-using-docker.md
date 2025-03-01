@@ -61,6 +61,15 @@ step 19:(docker run -d -p 80:80 docker/getting-started)
 step: 20: roll number(docker run -d -p 09:80 docker/getting-started)
 ![image](https://github.com/user-attachments/assets/2501d671-0bf1-4e23-ba45-c964928fdcda)
 
+step 21: docker login
+![image](https://github.com/user-attachments/assets/88eb37d3-f6ee-4250-9257-026afcf976d6)
+
+step 22:docker logout
+![image](https://github.com/user-attachments/assets/808d0b86-82fd-4691-95b1-7d0ba6f6e703)
+
+
+
+
 
 
 
