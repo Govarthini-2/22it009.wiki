@@ -13,7 +13,14 @@ step 6: docker pull nginx
 step 7: remove images
 ![image](https://github.com/user-attachments/assets/4aae8196-f478-47a2-8f8d-a2e5632d2854)
 step *:docker run hello-world
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/c86419e8-e6ef-45f9-955d-09cc95c6085b)
+step 8:container ls
+![image](https://github.com/user-attachments/assets/371b2d5c-cc76-498f-87dd-e90340dcaf78)
+step 9:docker ps
+![image](https://github.com/user-attachments/assets/371b2d5c-cc76-498f-87dd-e90340dcaf78)
+step:10 docker ps -a
+![image](https://github.com/user-attachments/assets/c144596f-97e7-417d-88cf-99a1bd758733)
+
 
 
 
