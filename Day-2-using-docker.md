@@ -6,6 +6,8 @@ step:3 docker images not visible
 ![image](https://github.com/user-attachments/assets/79834abf-f8c9-4ca2-92f3-126514c2c93b)
 step 4: docker hub sign up
 ![image](https://github.com/user-attachments/assets/465c14e6-c943-44aa-8e3e-524ab9617b66)
-
-
+step 5:docker pull hello-wordld
+![image](https://github.com/user-attachments/assets/2054d1cf-d0ec-4de4-98dd-0e0fd776b8df)
+step 6: docker pull nginx
+![image](https://github.com/user-attachments/assets/7c27cfac-54c2-470d-8c42-2a0447e0def0)
 
