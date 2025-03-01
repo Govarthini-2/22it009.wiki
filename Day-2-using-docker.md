@@ -11,6 +11,9 @@ step 5:docker pull hello-wordld
 step 6: docker pull nginx
 ![image](https://github.com/user-attachments/assets/7c27cfac-54c2-470d-8c42-2a0447e0def0)
 step 7: remove images
+![image](https://github.com/user-attachments/assets/4aae8196-f478-47a2-8f8d-a2e5632d2854)
+step *:docker run hello-world
 ![Uploading image.png…]()
+
 
 
